@@ -26,9 +26,14 @@ Run cells top to bottom. Try each TODO before opening its solution.
 
 ## Schedule (fits the 4-week plan)
 
+**New to AI?** Every lab starts with a **section 0: prerequisite** that explains the background in plain language
+(Lab 1: attention · Lab 2: how LLMs write text · Lab 3: RAG · Lab 4: how training and LoRA work ·
+Lab 5: data tools and metrics · Lab 6: memory, speed and safety). Read it before the code, then check the
+*What the exam expects* table at its end.
+
 | Week | Lab | Exam domains | Where to run |
 |---|---|---|---|
-| 1 | **Lab 1** — Tokens, embeddings, attention from scratch (starts with a *prerequisite: attention from zero* section — read it first if you're new to deep learning) | Core ML (30%) | ✅ Mac |
+| 1 | **Lab 1** — Tokens, embeddings, attention from scratch | Core ML (30%) | ✅ Mac |
 | 2 | **Lab 2** — Prompting + decoding (greedy, beam, temperature, top-p, JSON output) | Core ML, Experimentation | ✅ Mac (MPS) |
 | 2 | **Lab 3** — RAG from scratch (chunking, FAISS, reranking, hit-rate eval) | Software Dev, Core ML | ✅ Mac (MPS) |
 | 3 | **Lab 4** — LoRA fine-tuning + hyperparameter experiments | Experimentation (22%) | ✅ Mac (MPS) |
