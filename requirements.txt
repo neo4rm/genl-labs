@@ -1,0 +1,18 @@
+# Local (Mac) environment for the labs. On Colab most of these are preinstalled.
+torch>=2.4
+transformers>=4.55
+accelerate
+sentence-transformers
+faiss-cpu
+peft
+datasets
+scikit-learn
+pandas
+matplotlib
+spacy
+sacrebleu
+rouge_score
+onnx
+onnxruntime
+jupyterlab
+ipykernel
